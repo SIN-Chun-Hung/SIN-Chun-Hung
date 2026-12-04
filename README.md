@@ -2,7 +2,7 @@
 
 ### 📊 Applied Mathematics & Statistics | Data & Statistical Analyst
 
-I am a data professional with a strong foundation in Applied Mathematics and Biostatistics, specializing in translating complex datasets into actionable business and clinical insights. My focus is on building end-to-end analytical pipelines—from rigorous data wrangling and advanced statistical modeling to interactive BI dashboarding. 
+I am a data professional with a strong foundation in Applied Mathematics and Biostatistics, specializing in translating complex datasets into actionable business insights. My focus is on building end-to-end analytical pipelines—from rigorous data wrangling and advanced statistical modeling to interactive BI dashboarding. 
 
 ## 🛠️ Tech Stack & Tools
 - **Programming:** Python, R, SQL
