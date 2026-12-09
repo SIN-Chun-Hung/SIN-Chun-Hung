@@ -1,6 +1,6 @@
 # Hi there, I'm SIN Chun Hung. 👋
 
-### 📊 Applied Mathematics & Statistics | Data & Statistical Analyst
+### 📊 Applied Mathematics & Statistics | Data Analyst
 
 I am a data professional with a strong foundation in Applied Mathematics and Biostatistics, specializing in translating complex datasets into actionable business insights. My focus is on building end-to-end analytical pipelines—from rigorous data wrangling and advanced statistical modeling to interactive BI dashboarding. 
 
